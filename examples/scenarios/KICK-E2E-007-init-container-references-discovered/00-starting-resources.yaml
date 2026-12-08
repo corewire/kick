@@ -31,13 +31,13 @@ spec:
     spec:
       initContainers:
         - name: init
-          image: registry.k8s.io/pause:3.10
+          image: registry.k8s.io/pause:3.10@sha256:ee6521f290b2168b6e0935a181d4cff9be1ac3f505666ef0e3c98fae8199917a
           envFrom:
             - secretRef:
                 name: app-secret
       containers:
         - name: app
-          image: registry.k8s.io/pause:3.10
+          image: registry.k8s.io/pause:3.10@sha256:ee6521f290b2168b6e0935a181d4cff9be1ac3f505666ef0e3c98fae8199917a
 ---
 apiVersion: v1
 kind: Secret
