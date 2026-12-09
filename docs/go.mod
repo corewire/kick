@@ -1,3 +1,3 @@
 module github.com/corewire/kick/docs
 
-go 1.27.4
+go 1.27.5
